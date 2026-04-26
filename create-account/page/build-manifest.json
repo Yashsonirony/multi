@@ -1,0 +1,22 @@
+{
+  "devFiles": [],
+  "ampDevFiles": [],
+  "polyfillFiles": [
+    "static/chunks/0v6c_next_dist_build_polyfills_polyfill-nomodule.js"
+  ],
+  "lowPriorityFiles": [],
+  "rootMainFiles": [
+    "static/chunks/[turbopack]_browser_dev_hmr-client_hmr-client_ts_0.z5l~u._.js",
+    "static/chunks/0v6c_next_dist_compiled_next-devtools_index_0kmwfdz.js",
+    "static/chunks/0v6c_next_dist_compiled_react-dom_02emrvl._.js",
+    "static/chunks/0v6c_next_dist_compiled_react-server-dom-turbopack_0tm6i3c._.js",
+    "static/chunks/0v6c_next_dist_compiled_0vno9tg._.js",
+    "static/chunks/0v6c_next_dist_client_0b5iack._.js",
+    "static/chunks/0v6c_next_dist_0sztmz7._.js",
+    "static/chunks/0v6c_@swc_helpers_cjs_0s73j9o._.js",
+    "static/chunks/OneDrive_Desktop_client2_frontend_0rqeker._.js",
+    "static/chunks/turbopack-OneDrive_Desktop_client2_frontend_0~p-v4n._.js"
+  ],
+  "pages": {},
+  "ampFirstPages": []
+}
